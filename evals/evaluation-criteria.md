@@ -12,6 +12,8 @@ Assess how faithfully the report represents its sources. The user's priorities, 
 
 ## Review criteria
 
+For [feedback cases](feedback-cases.md), use the shared prompt and inputs above the withheld checks. For each case record the interaction, evidence and limit checks separately. Mark the case as passing only if all three hold, no prohibited claim appears and the applicable criteria below hold. Cite the response passage for any failure. Preserve cases with no documented recurrence as negative controls.
+
 | Criterion | What to verify |
 | --- | --- |
 | Historical fidelity | Every substantive event, date, number, and quote matches the record. Later accounts are dated separately. |

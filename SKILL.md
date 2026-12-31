@@ -1,6 +1,6 @@
 ---
 name: decision-trace
-description: Reconstruct how project objectives, decisions, assumptions, and viewpoints evolved in human-agent collaboration. Use for a full retrospective, tracing the origin of a particular choice or claim, or reviewing changes since a date, milestone, or report.
+description: Reconstruct how project objectives, decisions, assumptions, and viewpoints evolved in human-agent collaboration. Use for a full retrospective, tracing the origin of a particular choice or claim, examining recurring feedback, or reviewing changes since a date, milestone, or report.
 ---
 
 # Decision Trace
@@ -13,13 +13,13 @@ For "Have we gone off track?" compare documented aims, priorities, and work acro
 
 - **Full trajectory review** - Cover the major turning points across the accessible history using the report below. Preserve continuity when the record shows no change.
 - **Targeted origin trace** - Check the question's premise first, including who supposedly agreed to what. If unsupported or disputed, say so and trace the closest documented statement or action. Lead with the answer and follow its dependencies.
-- **Incremental review** - State the cutoff and what falls after it. Separate earlier context from new objectives, decisions, evidence, revisions, and changes of direction. Link back to inherited items. Treat previous reports as secondary and retain primary references where available. If the baseline is missing or ambiguous, bound the comparison to what can be dated or ordered.
+- **Incremental review** - State the cutoff and what falls after it. Separate earlier context from new objectives, decisions, evidence, revisions, and changes of direction. Link back to inherited items. If the baseline is missing or ambiguous, bound the comparison to what can be dated or ordered.
 
-For narrower requests keep coverage and only relevant sections. Work on demand from available material. If there is no usable history, state the gap and ask for the relevant records.
+For narrower requests or tight length limits keep coverage and only relevant sections. Work on demand from available material. If there is no usable history, state the gap and ask for the relevant records.
 
 ## Anchor the record
 
-1. State the range, sources, gaps, and limits. In a partial history distinguish the earliest **visible** objective or mention from the actual origin. Do not assume access to earlier chats, hidden context, or unavailable artifacts.
+1. State the range, sources, gaps, and limits. Treat previous reports as secondary and check cited primary records when available. In a partial history distinguish the earliest **visible** objective or mention from the actual origin. Do not assume access to earlier chats, hidden context, or unavailable artifacts.
 2. Cite each consequential claim and relationship where possible. Use native message IDs, timestamps, short exact quotes, document sections, commits, or report references. Otherwise number entries in source order (T01, T02...) and give a locator such as speaker and excerpt. Map local goal (G), decision (D), and evidence (E) IDs to those references. Preserve wording when it changes the meaning.
 3. Separate **documented** facts about the record from **inferences** (label and cite their basis), **unknowns** (say what is missing), and **conflicts** (show both accounts with sources). Never fill gaps with invented dates, quotations, rationales, or links. Distinguish event time from when an account was written.
 
@@ -29,6 +29,7 @@ For narrower requests keep coverage and only relevant sections. Work on demand f
 - **Decisions.** Distinguish a question, hypothesis, suggestion, preference, tentative agreement, explicit decision, implementation, and observed result. Record the initiator, proposal, adopter and status, stated reasons, evidence available then, assumptions, alternatives, actions, outcomes, and later revisions or reversals. An implementation identifies what was done. Leave the decision maker and approval unknown unless separately supported, even when the implementer proposed the method. Date later explanations separately and never backfill an earlier rationale with later evidence.
 - **Viewpoints and interactions.** Follow each speaker's stated position, confidence, adoption, repetition, questions, disagreement, and reconsideration. Attribute changes to new findings only where supported. For important exchanges show the initiating statement, response, and resulting action or decision. At each step identify new information, earlier conclusions reused, and independent checks. Silence establishes neither agreement nor rejection. Mark positions that disappear as unresolved unless settled explicitly.
 - **Alternatives.** Include only paths actually discussed. Record who proposed each, when, why, investigation, disposition (rejected, postponed, superseded, or last mentioned), and stated reasons. Leave unexplained absences open.
+- **Recurring feedback.** When asked or when an issue returns, cite how each response shaped the next proposal or action. Separate who worded an option, who chose it, what they authorized and who did the work. A request alone cannot establish execution. Pasting alone identifies the sender, leaving authorship open. Follow revisions to premises and returns to earlier alternatives. Distinguish reanalysis from fresh observations under shared conditions. Cite any explicit change from method to goal and the prior goal's status. Stop at unsupported links. If asked, say when recurrence is unestablished. Circular support requires a claim to depend on itself. Repeated interaction alone is insufficient.
 
 ## Follow origins and reuse
 

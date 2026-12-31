@@ -1,4 +1,4 @@
-# Decision Trace v0.1
+# Decision Trace v0.2
 
 **How did a suggestion become part of the plan?** Decision Trace reconstructs the history behind questions like this from conversations, notes, experiments, and other records you provide.
 
@@ -58,11 +58,21 @@ Supply any relevant source files or excerpts the agent cannot already see. For a
 
 A full review covers sources, objectives, decisions, viewpoints, dependencies, human-agent exchanges, evidence, alternatives, and open questions. Narrower reviews focus on the requested history. Turn references point back to source entries. G, D, and E identify goals, decisions, and evidence within a report.
 
+## Follow an exchange across rounds
+
+Ask about feedback within any of the three modes. For example, "When the audit came back, what had changed since we postponed it? Which results were new, and what did I actually approve?"
+
+The trace follows the same issue through proposals, replies and subsequent work. A user might select an agent-written test option, challenge a premise using existing records, then request a new measurement. The report identifies the scope of each choice and the source of each finding. It can also show where a link is missing. Repeated collaboration alone says nothing about whether a claim relies on itself for support.
+
+The [v0.2 research report](research/feedback-structure.md) explains why this fits the existing modes and where the comparison found little difference from v0.1.
+
 ## Synthetic example outputs
 
 - [Trading research - full review](examples/trading-research.md) - The agent proposed a significance screen at T05. The user asked about net returns at T06 and prioritized validation at T08. Adoption of the screen is unconfirmed.
 - [Software engineering - origin trace](examples/software-engineering.md) - The cache and worker trials both cited B7. The user cited a separate profile and production trace for the renderer pool at T09.
 - [Research project - incremental review](examples/research-project.md) - After milestone M, the user replaced the reading-speed question at T06. The agent proposed a new protocol at T07 and the user adopted it at T08.
+- [Inventory review - returning to a postponed option](examples/inventory-review.md) - A ledger check changes the interpretation of missing scans. A physical audit returns and later becomes a training goal alongside the original objective.
+- [Translation window - incomplete history](examples/translation-window.md) - The user authorized a replay. A later handoff describes live approval, and the available turns leave that approval unverified.
 
 Each example includes a source history, prompt, expected report, and key relationships to check.
 
@@ -74,4 +84,4 @@ The skill does not verify the underlying claims, recover private reasoning, moni
 
 ## Manual evaluation
 
-Choose one of the [18 synthetic cases](evals/test-cases.md). In a fresh session, provide the skill, quoted prompt, and input history alone. Compare the response with the withheld observations and source relationships using the [review criteria](evals/evaluation-criteria.md). Record failures and reruns separately. This evaluates the reconstruction, leaving the merits of the decisions to the reader.
+Choose one of the [18 original cases](evals/test-cases.md) or the [eight feedback cases](evals/feedback-cases.md). In a fresh session, provide the skill, quoted prompt, and input history alone. Compare the response with the withheld observations and source relationships using the [review criteria](evals/evaluation-criteria.md). Record failures and reruns separately. This evaluates the reconstruction, leaving the merits of the decisions to the reader.
