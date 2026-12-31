@@ -85,3 +85,5 @@ The skill does not verify the underlying claims, recover private reasoning, moni
 ## Manual evaluation
 
 Choose one of the [18 original cases](evals/test-cases.md) or the [eight feedback cases](evals/feedback-cases.md). In a fresh session, provide the skill, quoted prompt, and input history alone. Compare the response with the withheld observations and source relationships using the [review criteria](evals/evaluation-criteria.md). Record failures and reruns separately. This evaluates the reconstruction, leaving the merits of the decisions to the reader.
+
+After the [v0.2 comparison](evals/feedback-samples.md) at `c1a46e7`, the skill and [Inventory Review](examples/inventory-review.md) reference answer were revised to preserve who authorized what, what happened and what a source merely claimed. For an independent Claude check, supply only the revised skill and the example up to "Expected trace report". Save the answer before checking relationship 7. The original failure remains recorded.
